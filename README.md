@@ -55,14 +55,18 @@ Gravity was undefeated. Then somebody built wings.
 
 <div align="center">
 
+<p align="center">
 <img src="https://skillicons.dev/icons?i=py,ts,js,bash,solidity,pytorch,fastapi,nodejs,react,nextjs,tailwind,postgres,redis,prisma,docker,kubernetes,githubactions,aws,gcp,firebase,threejs,grafana&perline=11" alt="Python, TypeScript, JavaScript, Bash, Solidity, PyTorch, FastAPI, Node.js, React, Next.js, Tailwind CSS, PostgreSQL, Redis, Prisma, Docker, Kubernetes, GitHub Actions, AWS, Google Cloud, Firebase, Three.js, Grafana" />
+</p>
 
+<p align="center">
 <img src="https://img.shields.io/badge/Transformers-FF9D00?style=for-the-badge&logo=huggingface&logoColor=white" alt="Transformers" />
 <img src="https://img.shields.io/badge/Qdrant-DC244C?style=for-the-badge&logo=qdrant&logoColor=white" alt="Qdrant" />
 <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" alt="LangChain" />
 <img src="https://img.shields.io/badge/CrewAI-FF5A50?style=for-the-badge&logo=crewai&logoColor=white" alt="CrewAI" />
 <img src="https://img.shields.io/badge/MCP-5A45FF?style=for-the-badge&logo=modelcontextprotocol&logoColor=white" alt="MCP" />
 <img src="https://img.shields.io/badge/Ollama-333333?style=for-the-badge&logo=ollama&logoColor=white" alt="Ollama" />
+</p>
 
 </div>
 
