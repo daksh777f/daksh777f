@@ -8,7 +8,6 @@ I'm an AI + security engineer. I build AI agents, then the guardrails that keep 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-2b2740?style=for-the-badge)](https://www.linkedin.com/in/dakshg23)
 [![X](https://img.shields.io/badge/@WhatTheDaksh-2b2740?style=for-the-badge&logo=x&logoColor=bf91f3)](https://x.com/WhatTheDaksh)
 [![Email](https://img.shields.io/badge/Email-2b2740?style=for-the-badge&logo=gmail&logoColor=bf91f3)](mailto:iamdaksh23@gmail.com)
-[![Profile views](https://komarev.com/ghpvc/?username=daksh777f&label=Profile+views&color=7B5EA7&style=for-the-badge)](https://github.com/daksh777f)
 
 </div>
 
