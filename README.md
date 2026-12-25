@@ -24,7 +24,7 @@ Gravity was undefeated. Then somebody built wings.
 **AI you can trust**
 - **[Warden](https://github.com/daksh777f/Warden)** lets an AI agent shop without letting it overspend. The model picks, then a deterministic policy engine checks caps, price drift and signed quotes before anything gets paid.
 - **[Delegates](https://github.com/harshil-sri/delegates)** puts two AI advocates in a courtroom to negotiate for you. A clerk with no AI in it makes sure only a human can sign. Team of 2. I built most of the courtroom, replay and demo. [Try it](https://delegates.harshil-sri.in/court)
-- **[Prometheus](https://github.com/harshil-sri/prometheus)** is a fraud detector that attacks itself and retrains on whatever got through. Team build. I worked on the retraining loop, model ensemble and dashboard.
+- **[Prometheus](https://github.com/daksh777f/prometheus)** is a fraud detector that attacks itself and retrains on whatever got through. Team build. I worked on the retraining loop, model ensemble and dashboard.
 - **[BackDown](https://github.com/harshil-sri/BackDown)** measures how fast chatbots cave. Told only "I don't think that's right", Mistral Large 3 dropped 16 of 25 correct answers. Team of 3. I ran the factual half.
 - **[AstraSovereign](https://github.com/Chirag-agg/AstraSovereign)** is an AI workbench for files that can't leave the building: local models, and code that runs in a sandbox with no network. I worked on the app and its Docker setup.
 
